@@ -30,7 +30,7 @@ Fora do código, gosto de música e gatos.
 
 <img src="assets/projetos.svg" width="100%" alt="Projetos em destaque">
 
-<a href="https://github.com/yasmim-luizds/Sistema-de-Biblioteca"><img src="assets/projeto-biblioteca.svg" width="100%" alt="Sistema-de-Biblioteca — Desenvolvimento de sistemas"></a>
+<a href="https://github.com/yasmim-luizds/desconfia"><img src="assets/projeto-desconfia.svg" width="100%" alt="Desconfia - Sistema com IA"></a>
 <a href="https://github.com/yasmim-luizds/sistema_de_pontos_mongo"><img src="assets/projeto-pontos.svg" width="100%" alt="sistema_de_pontos_mongo — Aplicação e banco de dados"></a>
 <a href="https://github.com/yasmim-luizds/predicao-inadimplencia-cartao-credito"><img src="assets/projeto-predicao.svg" width="100%" alt="predicao-inadimplencia-cartao-credito — Análise de dados e predição"></a>
 
