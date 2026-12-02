@@ -9,7 +9,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/yasmim-luiz-dos-santos-770b192b6/"><img src="assets/contato-linkedin.svg" width="112" alt="LinkedIn"></a>
   <a href="mailto:yasmimluiz1989@gmail.com"><img src="assets/contato-email.svg" width="112" alt="E-mail"></a>
-  <a href="https://www.instagram.com/yasmim_luizds/"><img src="assets/contato-instagram.svg" width="112" alt="Instagram"></a>
 </p>
 
 <img src="assets/sobre.svg" width="100%" alt="Sobre mim">
